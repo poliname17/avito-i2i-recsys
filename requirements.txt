@@ -1,0 +1,5 @@
+duckdb==2.0.1
+lightgbm==4.7.0
+numpy==2.5.4
+pandas==3.0.6
+pytest==9.2.0
